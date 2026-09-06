@@ -45,5 +45,4 @@ python3 exercicio01.py
 ## Sobre mim
 
 Sou [Mary](https://github.com/Mary-Mrtns), estudante de Engenharia de
-Software, aprendendo um pouco a cada dia. Esse repositório é só uma
-pequena parte da caminhada.
+Software, aprendendo um pouco a cada dia. 
