@@ -1,4 +1,4 @@
-# — Laboratório de Programação
+# Laboratório de Programação
 
 Esses são os exercícios que fiz na disciplina de Laboratório de Programação, no segundo semestre de Engenharia de Software. É basicamente meu
 primeiro contato "de verdade" com Python: variável, laço, condicional,
