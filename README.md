@@ -1,5 +1,8 @@
 # Laboratório de Programação
 
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/status-conclu%C3%ADdo-brightgreen)
+
 Esses são os exercícios que fiz na disciplina de Laboratório de Programação, no segundo semestre de Engenharia de Software. É basicamente meu
 primeiro contato "de verdade" com Python: variável, laço, condicional,
 sorteio aleatório, a base de tudo.
